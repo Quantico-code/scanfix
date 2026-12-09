@@ -99,7 +99,7 @@ Files already done with the same size and mtime are skipped. A file that changed
 python3 -m unittest discover -s tests -v
 ```
 
-26 tests. They use a fake `ocrmypdf` shell script, so they pass with no OCR tools installed and no network.
+The tests use a fake `ocrmypdf` shell script, so they pass with no OCR tools installed and no network.
 
 ## Licence
 
