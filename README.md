@@ -8,7 +8,7 @@ Batch OCR for scanned PDFs. Point it at a folder, get searchable PDFs back. Stop
 
 ```sh
 brew install ocrmypdf tesseract          # macOS. Linux: apt install ocrmypdf tesseract-ocr
-curl -fsSLO https://raw.githubusercontent.com/<you>/scanfix/main/scanfix.py
+curl -fsSLO https://raw.githubusercontent.com/Quantico-code/scanfix/main/scanfix.py
 chmod +x scanfix.py
 ./scanfix.py ~/scans --out ~/ocr --dry-run
 ./scanfix.py ~/scans --out ~/ocr --jobs 4
