@@ -144,6 +144,8 @@ because the build machine had no ocrmypdf installed:
 plan: 2 to OCR, 0 skipped
 out:  /tmp/sfdemo/ocr
 mode: skip-text   lang: eng   jobs: 1
+note: ocrmypdf not found. The dry run shows the plan only.
+note: tesseract is not on PATH.
 
 /tmp/sfdemo/scans/invoice-01.pdf -> /tmp/sfdemo/ocr/scans/invoice-01.pdf
   /tmp/sfdemo/bin/ocrmypdf --output-type pdf --optimize 1 --language eng --skip-text /tmp/sfdemo/scans/invoice-01.pdf /tmp/sfdemo/ocr/scans/invoice-01.pdf
