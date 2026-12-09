@@ -218,6 +218,17 @@ class CliTests(unittest.TestCase):
         self.assertEqual(code, 2)
         self.assertIn("ocrmypdf not found", err)
 
+    def test_dry_run_without_ocrmypdf_still_plans(self):
+        write_pdf(os.path.join(self.root, "in", "a.pdf"))
+        code, out, err = run_main([
+            os.path.join(self.root, "in"), "--out", self.out,
+            "--ocrmypdf", os.path.join(self.root, "nope"), "--dry-run",
+        ])
+        self.assertEqual(code, 0)
+        self.assertIn("--skip-text", out)
+        self.assertIn("dry run shows the plan only", err)
+        self.assertFalse(os.path.exists(self.out))
+
     def test_dry_run_writes_nothing(self):
         write_pdf(os.path.join(self.root, "in", "a.pdf"))
         code, out, _ = run_main([

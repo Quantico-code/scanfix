@@ -415,11 +415,14 @@ def main(argv: Optional[List[str]] = None) -> int:
 
     ocrmypdf = find_tool(args.ocrmypdf)
     if not ocrmypdf:
-        warn("error: ocrmypdf not found.")
-        warn("  Install: brew install ocrmypdf")
-        warn("  Or:      pipx install ocrmypdf")
-        warn("  Docs:    https://ocrmypdf.readthedocs.io/en/latest/installation.html")
-        return 2
+        if not args.dry_run:
+            warn("error: ocrmypdf not found.")
+            warn("  Install: brew install ocrmypdf")
+            warn("  Or:      pipx install ocrmypdf")
+            warn("  Docs:    https://ocrmypdf.readthedocs.io/en/latest/installation.html")
+            return 2
+        warn("note: ocrmypdf not found. The dry run shows the plan only.")
+        ocrmypdf = args.ocrmypdf or "ocrmypdf"
     if not shutil.which("tesseract"):
         warn("note: tesseract is not on PATH. ocrmypdf needs it to read text.")
 
