@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scanfix"
+version = "0.1.0"
+description = "Batch OCR for scanned PDFs. Wraps ocrmypdf, writes a manifest, resumes safely."
+requires-python = ">=3.9"
+license = {text = "MIT"}
+readme = "README.md"
+
+[project.scripts]
+scanfix = "scanfix:main"
+
+[tool.setuptools]
+py-modules = ["scanfix"]
