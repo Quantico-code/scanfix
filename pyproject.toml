@@ -8,6 +8,7 @@ version = "0.1.0"
 description = "Batch OCR for scanned PDFs. Wraps ocrmypdf, writes a manifest, resumes safely."
 requires-python = ">=3.9"
 license = {text = "The No-Selling Licence v1.0"}
+authors = [{name = "Quanti"}]
 readme = "README.md"
 
 [project.scripts]

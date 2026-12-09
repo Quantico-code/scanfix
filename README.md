@@ -105,5 +105,6 @@ The tests use a fake `ocrmypdf` shell script, so they pass with no OCR tools ins
 
 The No-Selling Licence v1.0. Copyright (c) 2026 Quanti. Free to use, not
 free to sell. See `LICENSE`.
+Commercial use needs a written licence and the credit terms in section 4.
 
 ocrmypdf is MPL-2.0 and Tesseract is Apache-2.0. This repo contains no code from either project. It calls them as separate programs.
